@@ -1,0 +1,14 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+.DS_Store
+GEMINI.md
+.agents/
+logs/
+*.log
+chroma_store/
+reports/
+docs/
+tests/
+experiments/

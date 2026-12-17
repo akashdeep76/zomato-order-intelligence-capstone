@@ -1,5 +1,9 @@
-﻿.venv/
+.venv/
 __pycache__/
 *.pyc
+.DS_Store
 GEMINI.md
 .agents/
+logs/
+*.log
+chroma_store/
