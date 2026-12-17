@@ -21,12 +21,12 @@
 
 | run_id | model | cv_roc_auc | cv_pr_auc | cv_f1 | test_roc_auc | test_pr_auc | test_f1 | runtime_sec |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| cancel_01 | LogisticRegression+class_weight | 0.7866 | 0.2523 | 0.2533 | 0.8117 | 0.3233 | 0.2706 | 0.544 |
-| cancel_02 | LogisticRegression+SMOTE | 0.7855 | 0.2509 | 0.2476 | 0.8088 | 0.3181 | 0.2657 | 0.707 |
-| cancel_03 | RandomForest+SMOTE | 0.7584 | 0.2125 | 0.2578 | 0.7674 | 0.2262 | 0.2453 | 3.045 |
-| cancel_04 | XGBoost+scale_pos_weight | 0.7747 | 0.2503 | 0.2685 | 0.7916 | 0.3128 | 0.2932 | 1.117 |
-| cancel_05 | XGBoost+SMOTE | 0.7620 | 0.2361 | 0.1620 | 0.7834 | 0.2644 | 0.1562 | 1.395 |
-| cancel_06 | XGBoost+scale_pos_weight_tuned | 0.7838 | 0.2611 | 0.2652 | 0.8033 | 0.3314 | 0.2788 | 0.988 |
+| cancel_01 | LogisticRegression+class_weight | 0.7866 | 0.2523 | 0.2533 | 0.8117 | 0.3233 | 0.2706 | 0.373 |
+| cancel_02 | LogisticRegression+SMOTE | 0.7855 | 0.2509 | 0.2476 | 0.8088 | 0.3181 | 0.2657 | 0.472 |
+| cancel_03 | RandomForest+SMOTE | 0.7584 | 0.2125 | 0.2578 | 0.7674 | 0.2262 | 0.2453 | 2.375 |
+| cancel_04 | XGBoost+scale_pos_weight | 0.7747 | 0.2503 | 0.2685 | 0.7916 | 0.3128 | 0.2932 | 1.023 |
+| cancel_05 | XGBoost+SMOTE | 0.7620 | 0.2361 | 0.1620 | 0.7834 | 0.2644 | 0.1562 | 1.330 |
+| cancel_06 | XGBoost+scale_pos_weight_tuned | 0.7838 | 0.2611 | 0.2652 | 0.8033 | 0.3314 | 0.2788 | 0.908 |
 
 ## 3. Cost-Based Threshold Tuning (FN = INR 120, FP = INR 15)
 

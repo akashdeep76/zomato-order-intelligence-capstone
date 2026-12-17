@@ -31,20 +31,20 @@
 
 | run_id | model | params | cv_rmse | test_rmse | test_mae | test_r2 | runtime_sec |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| eta_01 | LinearRegression | `{"fit_intercept": true}` | 4.7970 | 4.9224 | 3.5363 | 0.8886 | 0.371 |
-| eta_02 | KNN | `{"n_neighbors": 5, "weights": "uniform"}` | 7.8531 | 7.9579 | 6.0459 | 0.7089 | 0.551 |
-| eta_03 | KNN | `{"n_neighbors": 15, "weights": "distance"}` | 7.5844 | 7.6817 | 5.7776 | 0.7287 | 0.557 |
-| eta_04 | Ridge | `{"alpha": 1.0, "random_state": 42}` | 4.7970 | 4.9224 | 3.5363 | 0.8886 | 0.366 |
-| eta_05 | Ridge | `{"alpha": 10.0, "random_state": 42}` | 4.7971 | 4.9228 | 3.5364 | 0.8886 | 0.329 |
-| eta_06 | Lasso | `{"alpha": 0.05, "random_state": 42}` | 4.7960 | 4.9167 | 3.5241 | 0.8889 | 0.328 |
-| eta_07 | Lasso | `{"alpha": 0.1, "random_state": 42}` | 4.8048 | 4.9241 | 3.5308 | 0.8885 | 0.377 |
-| eta_08 | ElasticNet | `{"alpha": 0.05, "l1_ratio": 0.5, "random_state": 42}` | 4.8403 | 4.9701 | 3.5740 | 0.8864 | 0.332 |
-| eta_09 | ElasticNet | `{"alpha": 0.1, "l1_ratio": 0.7, "random_state": 42}` | 4.8737 | 5.0006 | 3.6012 | 0.8850 | 0.334 |
-| eta_10 | RandomForest | `{"max_depth": 10, "n_estimators": 100, "random_state": 42}` | 5.2885 | 5.3219 | 3.8761 | 0.8698 | 2.213 |
-| eta_11 | RandomForest | `{"max_depth": 14, "min_samples_leaf": 3, "n_estimators": 150, "random_state": 42}` | 5.2522 | 5.3007 | 3.8487 | 0.8708 | 3.404 |
-| eta_12 | XGBoost | `{"learning_rate": 0.05, "max_depth": 3, "n_estimators": 200, "random_state": 42, "subsample": 0.8}` | 4.9413 | 5.0349 | 3.6551 | 0.8835 | 1.090 |
-| eta_13 | XGBoost | `{"colsample_bytree": 0.8, "learning_rate": 0.05, "max_depth": 4, "n_estimators": 300, "random_state": 42, "subsample": 0.8}` | 4.9310 | 4.9887 | 3.6274 | 0.8856 | 1.300 |
-| eta_14 | XGBoost | `{"learning_rate": 0.03, "max_depth": 5, "n_estimators": 400, "random_state": 42, "reg_lambda": 2.0}` | 5.0013 | 5.0467 | 3.6557 | 0.8829 | 1.895 |
+| eta_01 | LinearRegression | `{"fit_intercept": true}` | 4.7970 | 4.9224 | 3.5363 | 0.8886 | 0.328 |
+| eta_02 | KNN | `{"n_neighbors": 5, "weights": "uniform"}` | 7.8531 | 7.9579 | 6.0459 | 0.7089 | 0.454 |
+| eta_03 | KNN | `{"n_neighbors": 15, "weights": "distance"}` | 7.5844 | 7.6817 | 5.7776 | 0.7287 | 0.485 |
+| eta_04 | Ridge | `{"alpha": 1.0, "random_state": 42}` | 4.7970 | 4.9224 | 3.5363 | 0.8886 | 0.364 |
+| eta_05 | Ridge | `{"alpha": 10.0, "random_state": 42}` | 4.7971 | 4.9228 | 3.5364 | 0.8886 | 0.302 |
+| eta_06 | Lasso | `{"alpha": 0.05, "random_state": 42}` | 4.7960 | 4.9167 | 3.5241 | 0.8889 | 0.321 |
+| eta_07 | Lasso | `{"alpha": 0.1, "random_state": 42}` | 4.8048 | 4.9241 | 3.5308 | 0.8885 | 0.318 |
+| eta_08 | ElasticNet | `{"alpha": 0.05, "l1_ratio": 0.5, "random_state": 42}` | 4.8403 | 4.9701 | 3.5740 | 0.8864 | 0.330 |
+| eta_09 | ElasticNet | `{"alpha": 0.1, "l1_ratio": 0.7, "random_state": 42}` | 4.8737 | 5.0006 | 3.6012 | 0.8850 | 0.309 |
+| eta_10 | RandomForest | `{"max_depth": 10, "n_estimators": 100, "random_state": 42}` | 5.2885 | 5.3219 | 3.8761 | 0.8698 | 2.126 |
+| eta_11 | RandomForest | `{"max_depth": 14, "min_samples_leaf": 3, "n_estimators": 150, "random_state": 42}` | 5.2522 | 5.3007 | 3.8487 | 0.8708 | 3.301 |
+| eta_12 | XGBoost | `{"learning_rate": 0.05, "max_depth": 3, "n_estimators": 200, "random_state": 42, "subsample": 0.8}` | 4.9413 | 5.0349 | 3.6551 | 0.8835 | 1.128 |
+| eta_13 | XGBoost | `{"colsample_bytree": 0.8, "learning_rate": 0.05, "max_depth": 4, "n_estimators": 300, "random_state": 42, "subsample": 0.8}` | 4.9310 | 4.9887 | 3.6274 | 0.8856 | 1.303 |
+| eta_14 | XGBoost | `{"learning_rate": 0.03, "max_depth": 5, "n_estimators": 400, "random_state": 42, "reg_lambda": 2.0}` | 5.0013 | 5.0467 | 3.6557 | 0.8829 | 1.857 |
 
 ## 4. Residual Analysis (Winning Model on Test Set)
 

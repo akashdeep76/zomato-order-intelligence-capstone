@@ -8,7 +8,7 @@
 
 - Architecture: `Input(32) -> [Linear(64)->BN->ReLU->Drop(0.25)] -> [Linear(32)->BN->ReLU->Drop(0.25)] -> Linear(1)`
 - Initialization: He normal (`kaiming_normal_`, `nonlinearity='relu'`) | BatchNorm1d strictly before ReLU (verified)
-- Loss: `BCEWithLogitsLoss(pos_weight=14.2774)` | Early stopping patience=7 | Best epoch=26 (val_loss=0.9820) | Runtime=3.42s
+- Loss: `BCEWithLogitsLoss(pos_weight=14.2774)` | Early stopping patience=7 | Best epoch=26 (val_loss=0.9820) | Runtime=3.39s
 
 | Epoch | Train Loss | Val Loss | Val ROC-AUC | Checkpoint Status |
 | --- | --- | --- | --- | --- |

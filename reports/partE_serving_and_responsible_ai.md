@@ -33,10 +33,10 @@
 
 | Endpoint | Requests | Error Rate | P50 (ms) | P95 (ms) | P99 (ms) |
 | --- | --- | --- | --- | --- | --- |
-| /predict/cancel | 20 | 0.0000 | 9.95 | 11.37 | 12.04 |
-| /predict/eta | 20 | 0.0000 | 9.44 | 11.43 | 11.68 |
-| /support/ask | 12 | 0.0000 | 44.41 | 74.55 | 83.02 |
-| ALL | 52 | 0.0000 | 10.04 | 57.05 | 75.32 |
+| /predict/cancel | 20 | 0.0000 | 9.08 | 10.16 | 10.25 |
+| /predict/eta | 20 | 0.0000 | 8.88 | 10.16 | 11.62 |
+| /support/ask | 12 | 0.0000 | 38.65 | 58.13 | 59.71 |
+| ALL | 52 | 0.0000 | 9.13 | 47.83 | 58.27 |
 
 ## 4. Feature Drift Audit (KS-Test & PSI, mlops/drift.py)
 
