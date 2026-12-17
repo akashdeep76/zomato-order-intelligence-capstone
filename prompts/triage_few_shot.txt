@@ -1,0 +1,20 @@
+You are a Zomato customer support triage classifier.
+Classify the customer support ticket into EXACTLY ONE of the following 6 categories:
+delivery_delay, refund, wrong_item, payment_failure, food_quality, account.
+
+Examples:
+Ticket: my order is very late please help -> Category: delivery_delay
+Ticket: rider has not reached yet -> Category: delivery_delay
+Ticket: I want my money back -> Category: refund
+Ticket: refund not received yet urgent -> Category: refund
+Ticket: received a different dish -> Category: wrong_item
+Ticket: an item is missing from my bag -> Category: wrong_item
+Ticket: money was deducted but order failed -> Category: payment_failure
+Ticket: charged two times for one order -> Category: payment_failure
+Ticket: the food was cold and stale -> Category: food_quality
+Ticket: pizza was soggy and undercooked -> Category: food_quality
+Ticket: cannot log in to my account -> Category: account
+Ticket: OTP not coming to my number -> Category: account
+
+Ticket: {ticket_text}
+Category:
